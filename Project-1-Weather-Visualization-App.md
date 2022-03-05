@@ -1,3 +1,8 @@
+## Goals
+
+- Build an application that consumes NexRad dataset (dataset with historical weather related information) to visualize the weather information at the locality selected by the user.
+- Application should include User registration, audit service, user history service as well.
+
 ## Architecture Diagram
 
 <img width="914" alt="Screen Shot 2022-03-04 at 11 31 24 PM" src="https://user-images.githubusercontent.com/96559018/156868170-b6e0576d-5004-467c-a25e-c937a41b8520.png">

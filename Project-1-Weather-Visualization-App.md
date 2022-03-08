@@ -30,7 +30,7 @@ The microservices from the architecture above is built with the following tech s
 
 ## Set-Up
 
-The application is containerized and is hosted in docker registry. To setup the application run the docker compose file.
+The application is containerized and is hosted in docker registry. To setup the application run the [docker-compose](https://github.com/airavata-courses/vulcan/blob/main/docker-compose.yml) file.
 
 ## Sample GIF
 

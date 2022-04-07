@@ -2,7 +2,7 @@
 
 ## Design Plan
 
-![project-3-architecture-png](https://user-images.githubusercontent.com/96559018/162098883-4c367ca2-7ef8-49ec-bd95-87969965f024.png)
+![project-3-architecture](https://user-images.githubusercontent.com/96559018/162100682-1af10e73-7cfe-42f2-a3a4-9a464f72bc10.png)
 
 ## Architecture
 

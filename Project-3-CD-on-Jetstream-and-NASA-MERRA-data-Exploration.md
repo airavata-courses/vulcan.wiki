@@ -22,6 +22,8 @@
 - The individual service development branches are merged to the develop branch and from there on push to the main branch an ssh connection is made to the remote server where the Kubernetes cluster is hosted and a rolling update is made.
 - All the credentials and sensitive data are stored in the Github secrets.
 
+## Launching Jetstream Instances with Ansible and K8S setup
+
 ### Plan of action:
 * Using terraform and OpenStack CLI we will create the instances. (master and worker nodes).
 * Using Ansible playbooks we will connect to the above instances and run the playbooks to setup kubernetes.
@@ -88,4 +90,6 @@ Openstack availability zone list
 ```
 
 
+## REFERENCE
 
+- The ansible implementation to setup jetstream instance and Kubernetes Cluster is adapted from [Team-terra](https://github.com/airavata-courses/terra/wiki/Launching-instances-on-Jetstream-using-Ansible-and-setting-up-Kubernetes) 's implementation

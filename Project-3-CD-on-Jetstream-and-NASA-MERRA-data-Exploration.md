@@ -79,17 +79,6 @@ sudu su
 kubectl get nodes
 ```
 
-### Additional Information:
-* For knowing what is the external network you are currently in:
-```
-OpenStack network list --external 
-```
-* For knowing the availability zone available for you. 
-```
-Openstack availability zone list
-```
-
-
 ## REFERENCE
 
 - The ansible implementation to setup jetstream instance and Kubernetes Cluster is adapted from [Team-terra](https://github.com/airavata-courses/terra/wiki/Launching-instances-on-Jetstream-using-Ansible-and-setting-up-Kubernetes) 's implementation

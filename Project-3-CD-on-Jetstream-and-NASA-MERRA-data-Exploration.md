@@ -1,5 +1,3 @@
-## Project 3 CD on Jetstream and NASA MERRA data Exploration
-
 ## Architecture
 
 ![project-3-architecture](https://user-images.githubusercontent.com/96559018/162100682-1af10e73-7cfe-42f2-a3a4-9a464f72bc10.png)

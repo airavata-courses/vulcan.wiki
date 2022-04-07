@@ -12,7 +12,7 @@
 - Github Actions were used for Continuous integration and deployment.
 - On pushing the code to Github the Github workflow is triggered to build and push the image to registry and simultaneously a rolling update is made on the Kubernetes cluster in the remote server.
 
-### Branch setup for the pipeline
+## Branch setup for the CI/CD pipeline
 
 ![project-3-branch-pipeline](https://user-images.githubusercontent.com/96559018/162100336-09933416-4cd9-4a7f-8e03-8ac0dfb6afb1.png)
 

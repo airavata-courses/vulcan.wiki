@@ -67,9 +67,10 @@ What does the [instance-creation.sh](https://github.com/airavata-courses/terra/b
   * Setup SSH as an agent to connect to the remote machines
   * Run ansible playbooks to install kubernetes.
 
-4. Kubernetes is installed successfully in our cluster( at the end of the above script you will be logged into the master node) and all the control node can talk to all the worker nodes now. Now its time to start the deployments and services of our application. 
+4. Kubernetes is installed successfully in our cluster( at the end of the above script you will be logged into the master node) and all the necessary deployment files are copied to the master node. 
 ```
-bash run-kub-cluster.sh
+cd deploy
+bash deploy.sh
 ```
 
 5. To test the setup, you can ssh to the master machine and check the nodes connected. (Optional)

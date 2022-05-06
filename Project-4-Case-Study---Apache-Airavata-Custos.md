@@ -96,11 +96,11 @@ For analyzing and comparing the results from both the deployments we did the 500
 
 In our custos deployment, we got an average response time of 100ms which is similar to the dev custos deployment, The throughput was a little more at 157.252 requests/min.
 
-## CHALLENGES:
+## Challenges:
 
 •	We tried to deploy custos was initially on Jetstream 2 for a couple of times and it failed. Later we had to switch to Jetstream 1 to setup the instance
 
-## REFERENCE:
+## Reference:
 
 1. The current rancher setup for Jetstream 1 was referred from team [terra's](https://github.com/airavata-courses/terra/wiki/) implementation on Jetstream-2.
 2. The keycloak, cert-manager, vault, consul, vault was adapted from team [DSDummies](https://github.com/airavata-courses/DSDummies/wiki/) wiki page and thanks to team [Garuda](https://github.com/airavata-courses/Garuda) for helping us with fixing the issues with the setup.
